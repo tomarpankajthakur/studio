@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -52,7 +53,7 @@ export default function OneVerseDashboard() {
         <Separator className="my-4 w-10/12 self-center" />
 
         <div className="mt-auto flex w-full flex-col gap-4 px-2 lg:px-0">
-           <Link href="#" className="w-full">
+           <Link href="#" className="w-full hidden">
               <Button variant="ghost" className="w-full flex justify-center lg:justify-start items-center gap-3">
                 <Settings className="h-5 w-5" />
                 <span className="hidden lg:inline">Settings</span>
