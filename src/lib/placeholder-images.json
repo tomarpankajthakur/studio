@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-1",
+      "description": "User avatar for Alex Johnson",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODIwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-2",
+      "description": "User avatar for Maria Garcia",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzYxODg1MDQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user-3",
+      "description": "User avatar for James Smith",
+      "imageUrl": "https://images.unsplash.com/photo-1537511446984-935f663eb1f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzYxOTI5MTE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man professional"
+    },
+    {
+      "id": "user-4",
+      "description": "User avatar for Priya Patel",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHByb2ZpbGV8ZW58MHx8fHwxNzYxODY3Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman profile"
+    },
+    {
+      "id": "user-5",
+      "description": "User avatar for Chen Wei",
+      "imageUrl": "https://images.unsplash.com/photo-1623691079567-f5a272e9ab75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBnbGFzc2VzfGVufDB8fHx8MTc2MTk2NjI1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person glasses"
+    },
+    {
+      "id": "post-image-1",
+      "description": "Cityscape at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1758515110502-f02dbc8a2c9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaXR5c2NhcGUlMjBkdXNrfGVufDB8fHx8MTc2MTg5NjU1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cityscape dusk"
+    },
+    {
+      "id": "post-image-2",
+      "description": "Delicious looking pasta dish",
+      "imageUrl": "https://images.unsplash.com/photo-1560788784-66eda82b5eb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Zm9vZCUyMHBhc3RhfGVufDB8fHx8MTc2MTkwMzU5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food pasta"
+    },
+    {
+      "id": "post-image-3",
+      "description": "Person working on a laptop in a cafe",
+      "imageUrl": "https://images.unsplash.com/photo-1535957998253-26ae1ef29506?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b3JrJTIwbGFwdG9wfGVufDB8fHx8MTc2MTk3MTczNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "work laptop"
+    },
+    {
+      "id": "story-1",
+      "description": "Story image of a beach",
+      "imageUrl": "https://images.unsplash.com/photo-1460627390041-532a28402358?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWFjaCUyMHN1bnNldHxlbnwwfHx8fDE3NjE5NzE1NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach sunset"
+    },
+    {
+      "id": "story-2",
+      "description": "Story image of a concert",
+      "imageUrl": "https://images.unsplash.com/photo-1533137098665-47ca60257cec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb25jZXJ0JTIwY3Jvd2R8ZW58MHx8fHwxNzYxOTUwOTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concert crowd"
+    },
+    {
+      "id": "story-3",
+      "description": "Story image of a mountain hike",
+      "imageUrl": "https://images.unsplash.com/photo-1541542684-be0c46417a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3VudGFpbiUyMGhpa2luZ3xlbnwwfHx8fDE3NjE4Njg3ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain hiking"
+    },
+    {
+      "id": "story-4",
+      "description": "Story image of street art",
+      "imageUrl": "https://images.unsplash.com/photo-1583225214464-9296029427aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdHJlZXQlMjBhcnR8ZW58MHx8fHwxNzYxOTAxOTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street art"
+    },
+    {
+      "id": "story-5",
+      "description": "Story image of a pet cat",
+      "imageUrl": "https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXQlMjBwZXR8ZW58MHx8fHwxNzYxODc3MTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat pet"
+    },
+    {
+      "id": "story-6",
+      "description": "Story image of a coffee cup",
+      "imageUrl": "https://images.unsplash.com/photo-1681838853984-697bbb001257?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBhcnR8ZW58MHx8fHwxNzYxODkwODUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee art"
+    }
+  ]
 }
