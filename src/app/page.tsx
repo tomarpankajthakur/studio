@@ -18,7 +18,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { Separator } from '@/components/ui/separator';
-import { Home, Users, MessageSquare, Briefcase, Compass, Settings, PanelLeft, MoreHorizontal, Clapperboard, Phone, UserPlus } from 'lucide-react';
+import { Home, Users, MessageSquare, Briefcase, Compass, Settings, PanelLeft, MoreHorizontal, Clapperboard, Phone, UserPlus, Camera } from 'lucide-react';
 import DualIdentitySwitcher from '@/components/oneverse/dual-identity-switcher';
 import StoryReel from '@/components/oneverse/story-reel';
 import CreatePost from '@/components/oneverse/create-post';
@@ -31,6 +31,7 @@ import { cn } from '@/lib/utils';
 const navItems = [
   { href: '/', icon: Home, label: 'Home' },
   { href: '/discover', icon: Compass, label: 'Discover' },
+  { href: '/camera', icon: Camera, label: 'Camera' },
   { href: '/shorts', icon: Clapperboard, label: 'Shorts' },
   { href: '/messages', icon: MessageSquare, label: 'Messages' },
 ];
