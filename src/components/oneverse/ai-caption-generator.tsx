@@ -1,7 +1,7 @@
 'use client';
 
-import { useState } from 'react';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useState, useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getAICaption } from '@/app/actions';
 import type { User } from '@/lib/types';
 import { AICaptionGeneratorOutput } from '@/ai/flows/ai-caption-generator';
@@ -56,7 +56,7 @@ function CopyButton({ textToCopy }: { textToCopy: string }) {
 }
 
 export default function AiCaptionGenerator({ user, onPostCreated }: AiCaptionGeneratorProps) {
-  const [state, formAction] = useFormState(getAICaption, initialState);
+  const [state, formAction] = useActionState(getAICaption, initialState);
   const [postContent, setPostContent] = useState('');
 
   const handleCaptionClick = (caption: string) => {

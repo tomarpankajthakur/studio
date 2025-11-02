@@ -1,7 +1,7 @@
 'use client';
 
-import { useState } from 'react';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useState, useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getProfileMatches } from '@/app/actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -56,44 +56,7 @@ function ProfileList({ profiles }: { profiles: SuggestedProfile[] }) {
 
 
 export default function AiProfileMatcher() {
-  const [state, formAction] = useFormState(getProfileMatches, initialState);
-
-  // This function simulates calling the AI and maps the result to our mock user data
-  const handleFormAction = async (formData: FormData) => {
-    const mockInput = {
-      userProfile: `Name: ${currentUser.name}, Bio: ${currentUser.bio}, Skills: ${currentUser.skills?.join(', ')}, Interests: ${currentUser.interests?.join(', ')}`,
-      userActivity: 'Posted about React and Next.js, liked a post about UI/UX design.',
-    };
-
-    const aiResult = await getProfileMatches(mockInput);
-    
-    // In a real app, you would fetch profile details based on aiResult.profileId
-    // Here, we'll just use the reason from AI and map it to our existing mock users
-    const matchedProfiles = aiResult
-    .map((match, index) => {
-      const user = allUsers.find(u => u.id === match.profileId) || allUsers[index + 1]; // Fallback for demo
-      if (!user) return null;
-      return {
-        profileId: user.id,
-        name: user.name,
-        handle: user.handle,
-        avatar: user.avatar,
-        reason: match.reason,
-      };
-    })
-    .filter((p): p is SuggestedProfile => p !== null);
-
-
-    // This part is a bit of a hack to update the form state manually
-    // because we are intercepting the action.
-    // In a simpler scenario, you'd just call formAction(formData).
-    // @ts-ignore
-    _formState.current = { ..._formState.current, pending: false, data: { output: matchedProfiles } };
-    // This is a way to trigger re-render for useFormState
-    // @ts-ignore
-    setState(s => ({...s, output: matchedProfiles}));
-
-  };
+  const [state, formAction, isPending] = useActionState(getProfileMatches, initialState);
   
   // A simplified form action for the demo
   const simplifiedFormAction = async () => {
