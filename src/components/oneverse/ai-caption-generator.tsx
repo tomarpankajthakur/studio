@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Bot, Clipboard, ClipboardCheck, CornerDownLeft, Sparkles, Image as ImageIcon, Video, Mic } from 'lucide-react';
+import { Bot, Clipboard, ClipboardCheck, CornerDownLeft, Sparkles, Image as ImageIcon, Video, Mic, Clapperboard, Smile, Phone } from 'lucide-react';
 import { Avatar, AvatarImage, AvatarFallback } from '../ui/avatar';
 import { Separator } from '../ui/separator';
 
@@ -82,10 +82,13 @@ export default function AiCaptionGenerator({ user, onPostCreated }: AiCaptionGen
         />
       </div>
 
-      <div className="flex items-center gap-2 -mt-2 ml-16">
+      <div className="flex flex-wrap items-center gap-2 -mt-2 ml-16">
         <Button variant="outline" size="icon" className="h-8 w-8"><ImageIcon className="h-4 w-4" /></Button>
         <Button variant="outline" size="icon" className="h-8 w-8"><Video className="h-4 w-4" /></Button>
+        <Button variant="outline" size="icon" className="h-8 w-8"><Clapperboard className="h-4 w-4" /></Button>
         <Button variant="outline" size="icon" className="h-8 w-8"><Mic className="h-4 w-4" /></Button>
+        <Button variant="outline" size="icon" className="h-8 w-8"><Phone className="h-4 w-4" /></Button>
+        <Button variant="outline" size="icon" className="h-8 w-8"><Smile className="h-4 w-4" /></Button>
       </div>
 
       <Separator />
@@ -93,7 +96,7 @@ export default function AiCaptionGenerator({ user, onPostCreated }: AiCaptionGen
       <form action={formAction} className="space-y-4">
         <Textarea
           name="contentDescription"
-          placeholder="Describe your photo or video to get AI suggestions (e.g., 'A photo of a sunset over the beach')..."
+          placeholder="Describe your content for AI suggestions (e.g., 'A photo of a sunset')..."
           required
         />
         <div className="flex justify-end">
